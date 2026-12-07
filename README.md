@@ -54,12 +54,12 @@ BizSpring电商平台基于Spring Cloud构建，结合了Nacos、MySQL、Redis�
 ## <font style="color:rgb(64, 72, 91);">系统展示</font>
 ![](web-shop.png)
 
-# 体验地址
-| 系统 | H5二维码 | APP下载 | H5 URL | PC URL |
-| --- | --- | --- | --- | --- |
-| 商城 | ![](shop-shop-h5.png) | ![](shop-shop-apk.png)  | [https://shop.bizspring.cn/shop/#](https://shop.bizspring.cn/shop/#) | [https://shop.bizspring.cn/pc/#](https://shop.bizspring.cn/pc/#) |
-| 商家 | ![](shop-merchant-h5.png) |![](shop-merchant-apk.png)  | [https://shop.bizspring.cn/merchant/#](https://shop.bizspring.cn/merchant/#) | [https://shop.bizspring.cn/biz/#](https://shop.bizspring.cn/biz/#) |
-| 管理 | [https://shop.bizspring.cn](https://shop.bizspring.cn) |  | [https://shop.bizspring.cn](https://shop.bizspring.cn) | [https://shop.bizspring.cn](https://shop.bizspring.cn) |
+# 体验地址(跨境b2b)
+| 系统  | H5 URL | PC URL |
+| ---  | --- | --- |
+| 商城 |  [https://b2b.bizspring.cn](https://b2b.bizspring.cn) | [https://b2b.bizspring.cn](https://b2b.bizspring.cn) |
+| 商家 |  [https://b2b.bizspring.cn/merchant/#](https://b2b.bizspring.cn/merchant/#) | [https://b2b.bizspring.cn/biz/#](https://b2b.bizspring.cn/biz/#) |
+| 管理 |  [https://b2b.bizspring.cn/manager/](https://b2b.bizspring.cn/manager/) | [https://b2b.bizspring.cn/manager/](https://b2b.bizspring.cn/manager/) |
 
 
 ## 
@@ -140,12 +140,12 @@ bizspring-admin-vue3-i18n/  //管理平台-前端vue
 
 
 
-# 体验地址
-| 系统 | H5二维码 | APP下载 | H5 URL | PC URL |
-| --- | --- | --- | --- | --- |
-| 商城 | ![](shop-shop-h5.png) | ![](shop-shop-apk.png)  | [https://shop.bizspring.cn/shop/#](https://shop.bizspring.cn/shop/#) | [https://shop.bizspring.cn/pc/#](https://shop.bizspring.cn/pc/#) |
-| 商家 | ![](shop-merchant-h5.png) |![](shop-merchant-apk.png)  | [https://shop.bizspring.cn/merchant/#](https://shop.bizspring.cn/merchant/#) | [https://shop.bizspring.cn/biz/#](https://shop.bizspring.cn/biz/#) |
-| 管理 | [https://shop.bizspring.cn](https://shop.bizspring.cn) |  | [https://shop.bizspring.cn](https://shop.bizspring.cn) | [https://shop.bizspring.cn](https://shop.bizspring.cn) |
+# 体验地址(跨境b2b)
+| 系统 | H5 URL | PC URL |
+| --- | --- | --- |
+| 商城 |  [https://b2b.bizspring.cn](https://b2b.bizspring.cn) | [https://b2b.bizspring.cn](https://b2b.bizspring.cn) |
+| 商家 |  [https://b2b.bizspring.cn/merchant/#](https://b2b.bizspring.cn/merchant/#) | [https://b2b.bizspring.cn/biz/#](https://b2b.bizspring.cn/biz/#) |
+| 管理 |  [https://b2b.bizspring.cn/manager/](https://b2b.bizspring.cn/manager/) | [https://b2b.bizspring.cn/manager/](https://b2b.bizspring.cn/manager/) |
 
 
 # 实施及售后
